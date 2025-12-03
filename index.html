@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guion de Exposición - HostData</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f5f9;
+            margin: 0;
+            padding: 20px;
+            color: #334155;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* Tarjeta de Diapositiva */
+        .slide-card {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            page-break-inside: avoid; /* Para imprimir */
+        }
+
+        .slide-header {
+            background-color: #0f172a;
+            color: white;
+            padding: 15px 20px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .slide-number {
+            background: rgba(255,255,255,0.2);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+        }
+
+        /* Bloques de Orador */
+        .speaker-block {
+            padding: 20px;
+            border-left: 8px solid transparent;
+            position: relative;
+        }
+
+        /* Estilos J.A.C. (Gestión) - AZUL */
+        .speaker-jac {
+            background-color: #f0f9ff; /* Azul muy claro */
+            border-left-color: #0ea5e9; /* Azul fuerte */
+        }
+
+        .speaker-jac .role-badge {
+            background-color: #0ea5e9;
+            color: white;
+        }
+
+        /* Estilos J.A.D. (Técnico) - VERDE */
+        .speaker-jad {
+            background-color: #f0fdf4; /* Verde muy claro */
+            border-left-color: #22c55e; /* Verde fuerte */
+        }
+
+        .speaker-jad .role-badge {
+            background-color: #22c55e;
+            color: white;
+        }
+
+        .role-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            padding: 4px 8px;
+            border-radius: 4px;
+            text-transform: uppercase;
+        }
+
+        .speaker-name {
+            font-weight: 800;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .speaker-jac .speaker-name { color: #0369a1; }
+        .speaker-jad .speaker-name { color: #15803d; }
+
+        .script-text {
+            font-size: 1.15rem;
+            line-height: 1.6;
+        }
+
+        .highlight {
+            background-color: #fef3c7; /* Amarillo resaltador */
+            padding: 0 4px;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        .instruction {
+            font-style: italic;
+            color: #64748b;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        /* Botón de impresión */
+        .print-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #0f172a;
+            color: white;
+            border: none;
+            padding: 15px 20px;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 100;
+        }
+
+        @media print {
+            .print-btn { display: none; }
+            body { background: white; padding: 0; }
+            .slide-card { box-shadow: none; border: 1px solid #ccc; margin-bottom: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div style="text-align: center; margin-bottom: 40px;">
+        <h1 style="color: #0f172a; margin-bottom: 5px;">Guion de Presentación: HostData</h1>
+        <p style="color: #64748b;">🔵 José Antonio Cabello (Gestión) &nbsp;|&nbsp; 🟢 José Antonio Deyan (Técnico)</p>
+    </div>
+
+    <!-- DIAPOSITIVA 1 -->
+    <div class="slide-card">
+        <div class="slide-header">
+            <span>Título: HostData</span>
+            <span class="slide-number">Diapositiva 1</span>
+        </div>
+        <div class="speaker-block speaker-jac">
+            <span class="role-badge">J.A.C.</span>
+            <span class="speaker-name"><i class="fa-solid fa-user-tie"></i> José Antonio Cabello</span>
+            <span class="instruction">(Tono seguro y profesional)</span>
+            <p class="script-text">
+                Buenos días/tardes. Somos José Antonio Cabello y José Antonio Deyan.<br><br>
+                Venimos a presentarles <strong>HostData</strong>, una solución tecnológica diseñada para simplificar el cumplimiento legal en el sector turístico y de movilidad.<br><br>
+                Nuestra misión es transformar una obligación administrativa compleja en un proceso <strong>100% automático y sin riesgos</strong> para las PYMES.
+            </p>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 2 -->
+    <div class="slide-card">
+        <div class="slide-header">
+            <span>El Desafío: RD 933/2021</span>
+            <span class="slide-number">Diapositiva 2</span>
+        </div>
+        <div class="speaker-block speaker-jac">
+            <span class="role-badge">J.A.C.</span>
+            <span class="speaker-name"><i class="fa-solid fa-user-tie"></i> José Antonio Cabello</span>
+            <span class="instruction">(Señalando el problema en la pantalla)</span>
+            <p class="script-text">
+                El origen de nuestro proyecto es ineludible: el <strong>Real Decreto 933/2021</strong>. Esta ley obliga a comunicar los datos de viajeros al Ministerio del Interior.<br><br>
+                Para nuestros clientes (hoteles y Rent-a-Car), esto significa dos cosas: una enorme carga de trabajo manual y un <span class="highlight">riesgo financiero severo</span>.<br><br>
+                Un error o un incumplimiento puede suponer multas de hasta <strong>30.000 €</strong>.
+            </p>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 3 -->
+    <div class="slide-card">
+        <div class="slide-header">
+            <span>La Solución: HostData</span>
+            <span class="slide-number">Diapositiva 3</span>
+        </div>
+        <div class="speaker-block speaker-jad">
+            <span class="role-badge">J.A.D.</span>
+            <span class="speaker-name"><i class="fa-solid fa-laptop-code"></i> José Antonio Deyan</span>
+            <span class="instruction">(Con entusiasmo, explicando la solución)</span>
+            <p class="script-text">
+                Aquí es donde entra HostData con un modelo <strong>Freemium disruptivo</strong>.<br><br>
+                La base del software —el cumplimiento legal y el envío de datos— es <span class="highlight">totalmente gratuita</span>. Esto elimina la barrera de coste y nos garantiza una adopción masiva.<br><br>
+                Técnicamente, nos diferenciamos por la <strong>automatización segura</strong> y la <strong>modularidad</strong>. Una vez captamos al cliente, ofrecemos módulos de pago como el Channel Manager, CRM y Soporte Premium para generar ingresos.
+            </p>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 4 -->
+    <div class="slide-card">
+        <div class="slide-header">
+            <span>Equipo Promotor</span>
+            <span class="slide-number">Diapositiva 4</span>
+        </div>
+        <div class="speaker-block speaker-jac">
+            <span class="role-badge">J.A.C.</span>
+            <span class="speaker-name"><i class="fa-solid fa-user-tie"></i> José Antonio Cabello</span>
+            <span class="instruction">(Presentando a su socio)</span>
+            <p class="script-text">
+                La fuerza del proyecto es nuestro equipo complementario.<br><br>
+                Quiero presentar a <strong>José Antonio Deyan</strong> (34 años, Tenerife). Él es nuestro <strong>Full-Stack Developer</strong>. Es el motor técnico que garantiza la seguridad, la escalabilidad y el desarrollo rápido del producto.
+            </p>
+        </div>
+        <hr style="border: 0; border-top: 1px dashed #cbd5e1; margin: 0;">
+        <div class="speaker-block speaker-jad">
+            <span class="role-badge">J.A.D.</span>
+            <span class="speaker-name"><i class="fa-solid fa-laptop-code"></i> José Antonio Deyan</span>
+            <span class="instruction">(Presentando a su socio)</span>
+            <p class="script-text">
+                Y yo presento a <strong>José Antonio Cabello</strong> (30 años, Tenerife).<br><br>
+                Con su experiencia en Ingeniería Civil, consultoría y logística, él aporta la <strong>visión de negocio</strong>, el conocimiento administrativo y la hoja de ruta estratégica de HostData.
+            </p>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 5 -->
+    <div class="slide-card">
+        <div class="slide-header">
+            <span>Análisis de Mercado</span>
+            <span class="slide-number">Diapositiva 5</span>
+        </div>
+        <div class="speaker-block speaker-jac">
+            <span class="role-badge">J.A.C.</span>
+            <span class="speaker-name"><i class="fa-solid fa-user-tie"></i> José Antonio Cabello</span>
+            <p class="script-text">
+                El mercado es inmenso. Nuestro Target Total supera las <span class="highlight">30.000 empresas potenciales</span> en España.<br><br>
+                Nos enfocamos en la <strong>PYME y el apartamento turístico</strong>, un segmento desatendido por las grandes soluciones.<br><br>
+                Como ven en la tabla: la competencia es cara. Nosotros entramos con el modelo Freemium: <strong>damos gratis lo que la ley obliga</strong> y cobramos por los módulos que hacen crecer el negocio.
+            </p>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 6 -->
+    <div class="slide-card">
+        <div class="slide-header">
+            <span>Estrategia de Marketing</span>
+            <span class="slide-number">Diapositiva 6</span>
+        </div>
+        <div class="speaker-block speaker-jac">
+            <span class="role-badge">J.A.C.</span>
+            <span class="speaker-name"><i class="fa-solid fa-user-tie"></i> José Antonio Cabello</span>
+            <p class="script-text">
+                Nuestra estrategia es la <strong>adopción masiva + Upselling</strong>.<br><br>
+                Para la promoción, invertimos fuerte en <strong>Marketing de Contenidos</strong>. Los Webinars educativos sobre la Ley 933/2021 nos posicionan como expertos y generan leads de muy alta calidad, además de usar SEO específico para capturar esas búsquedas.
+            </p>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 7 -->
+    <div class="slide-card">
+        <div class="slide-header">
+            <span>Operaciones y RRHH</span>
+            <span class="slide-number">Diapositiva 7</span>
+        </div>
+        <div class="speaker-block speaker-jac">
+            <span class="role-badge">J.A.C.</span>
+            <span class="speaker-name"><i class="fa-solid fa-user-tie"></i> José Antonio Cabello</span>
+            <p class="script-text">
+                Hemos diseñado una estructura <strong>100% remota y basada en la nube</strong>. Esto minimiza los costes fijos y garantiza una escalabilidad total.<br><br>
+                En el Año 1, el equipo principal somos los dos socios. Las primeras contrataciones serán estratégicas: soporte y administración a <strong>media jornada</strong> para mantener la calidad sin disparar gastos.
+            </p>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 8 -->
+    <div class="slide-card">
+        <div class="slide-header">
+            <span>Plan Financiero</span>
+            <span class="slide-number">Diapositiva 8</span>
+        </div>
+        <div class="speaker-block speaker-jac">
+            <span class="role-badge">J.A.C.</span>
+            <span class="speaker-name"><i class="fa-solid fa-user-tie"></i> José Antonio Cabello</span>
+            <span class="instruction">(Haciendo énfasis en la solvencia)</span>
+            <p class="script-text">
+                Somos solventes desde el día uno. Aportamos un <strong>Capital Social de 6.000 €</strong>, que cubre sobradamente la Inversión Inicial de 5.440 €.<br><br>
+                Nuestra previsión es conservadora: con solo <span class="highlight">120 clientes de pago</span> en el primer año, ya cubrimos gastos y proyectamos un beneficio positivo de <strong>2.796 €</strong>.
+            </p>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 9 -->
+    <div class="slide-card">
+        <div class="slide-header">
+            <span>Análisis DAFO</span>
+            <span class="slide-number">Diapositiva 9</span>
+        </div>
+        <div class="speaker-block speaker-jac">
+            <span class="role-badge">J.A.C.</span>
+            <span class="speaker-name"><i class="fa-solid fa-user-tie"></i> José Antonio Cabello</span>
+            <p class="script-text">
+                <strong>Fortalezas:</strong> Equipo complementario y modelo Freemium disruptivo.<br>
+                <strong>Oportunidad:</strong> La demanda cautiva que genera la obligación legal.
+            </p>
+        </div>
+        <hr style="border: 0; border-top: 1px dashed #cbd5e1; margin: 0;">
+        <div class="speaker-block speaker-jad">
+            <span class="role-badge">J.A.D.</span>
+            <span class="speaker-name"><i class="fa-solid fa-laptop-code"></i> José Antonio Deyan</span>
+            <p class="script-text">
+                <strong>Amenaza:</strong> Los cambios técnicos en la plataforma del Ministerio, que mitigamos con una arquitectura flexible.<br>
+                <strong>Debilidad:</strong> Equipo reducido al inicio, que compensamos con alta automatización tecnológica.
+            </p>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 10 -->
+    <div class="slide-card">
+        <div class="slide-header">
+            <span>Seguridad y Marco Legal</span>
+            <span class="slide-number">Diapositiva 10</span>
+        </div>
+        <div class="speaker-block speaker-jad">
+            <span class="role-badge">J.A.D.</span>
+            <span class="speaker-name"><i class="fa-solid fa-laptop-code"></i> José Antonio Deyan</span>
+            <span class="instruction">(Transmitiendo seriedad y confianza)</span>
+            <p class="script-text">
+                La seguridad es nuestra prioridad. Garantizamos el <strong>cumplimiento estricto del RGPD</strong> con encriptación de extremo a extremo y servidores en la UE.<br><br>
+                Además, HostData se constituye como <strong>Sociedad Limitada</strong> y contratamos seguros de ciberriesgos para proteger el activo y la confianza de nuestros clientes.
+            </p>
+        </div>
+    </div>
+
+    <!-- DIAPOSITIVA 11 & 12 -->
+    <div class="slide-card">
+        <div class="slide-header">
+            <span>Conclusión y Cierre</span>
+            <span class="slide-number">Diapositiva 11 & 12</span>
+        </div>
+        <div class="speaker-block speaker-jac">
+            <span class="role-badge">J.A.C.</span>
+            <span class="speaker-name"><i class="fa-solid fa-user-tie"></i> José Antonio Cabello</span>
+            <p class="script-text">
+                En resumen: HostData es una inversión sólida que ataca un problema crítico en un mercado en expansión.<br><br>
+                Tenemos el equipo, el modelo rentable y el mercado cautivo.<br><br>
+                <strong>Estamos listos para escalar. Muchas gracias por su tiempo, quedamos a su disposición para cualquier pregunta.</strong>
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<button class="print-btn" onclick="window.print()">
+    <i class="fa-solid fa-print"></i> Imprimir / Guardar PDF
+</button>
+
+</body>
+</html>
